@@ -7,7 +7,7 @@
 
 ## Roadmap
 
-1. [Week 1]()
+1. [Week 1](https://github.com/ericadamski/simple-chat-app/wiki/Week-1)
 1. [Week 2]()
 1. [Week 3]()
 1. [Week 4]()
