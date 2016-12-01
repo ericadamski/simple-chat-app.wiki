@@ -26,6 +26,13 @@ This is the process you will be completing a few weeks before every deliverable.
         - [ ] Edit the rough copy
         - [ ] COMPLETE :tada:
 
+        ```markdown
+            - [x] Write the description
+            - [ ] Write a rough copy of each of the process numbers
+            - [ ] Edit the rough copy
+            - [ ] COMPLETE :tada:
+        ```
+
 1. It is then the teams job to setup and maintain the sprint board (github project) [1.75%]
 
     - It is each team members job to make sure that their issue card is always in the right category.
