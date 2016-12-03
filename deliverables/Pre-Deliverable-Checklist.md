@@ -1,6 +1,6 @@
 # Pre-Deliverable Checklist
 
-This is the process you will be completing a few weeks before every deliverable. The purpose of this is to outline your expectations (of yourself) and the results you expect to have by the deliverable date.
+This is the process you will be completing a few weeks before every deliverable. The purpose of this is to outline your expectations (for yourself) and the results you expect to have by the deliverable date.
 
 ## Process
 > Tag @ericadamski for marks, or if you have any questions about any point below.
@@ -11,11 +11,11 @@ This is the process you will be completing a few weeks before every deliverable.
 
 1. Select roles for the rest of the team members. [1.75%]
 
-    - This is not the team leads decision, you will choose your own role.
+    - This is not the team leads decision, you will choose your own role. (Discuss and decide as a team, cannot have duplicate roles)
 
-1. Got to the github repository for this class. [1.75%]
+1. Go to the github repository for this class. [1.75%]
 
-    - Create a new `milestone` called `Sprint 1` and sent the due date appropriately.
+    - Create a new `milestone` called `Sprint 1` and sent the due date as mentioned by @ericadamski.
 
 1. As a group decided what your product will look at the end of this sprint then with the team lead moderating each person must create an issue in github, assign themselves, select the appropriate milestone and write a description of how to accomplish the task. [1.75%]
 

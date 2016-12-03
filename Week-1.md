@@ -24,6 +24,8 @@ This is our first week of WebDev6, this is where all the exciting stuff begins! 
 
 1. Download and install Slack [1.75%]
 
+    - Join this slack [https://wd6.slack.com]
+
     - You can either download the [application](https://slack.com/downloads/osx) or [Franz](http://meetfranz.com/)
 
 1. Download and install [3.50%]
@@ -32,6 +34,8 @@ This is our first week of WebDev6, this is where all the exciting stuff begins! 
     - [NodeJS LTS](https://nodejs.org) [1.75%]
 
 1. Fork https://github.com/ericadamski/simple-chat-app [1.75%]
+
+    > TODO: Add images and elaborate on this process.
 
     - Select one of your group to own the github repository (keep it in their account)
     - Once said team member has forked the repository go to the settings and,
