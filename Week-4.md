@@ -20,3 +20,5 @@ By now you have handed in your first deliverable! :tada: Which means from hear o
 1. Setup your first feature branches! [3.50%]
 
 > TODO: complete walkthrough of this with images and stuff :p Will go through this is class for sure!
+
+## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-3) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-5)

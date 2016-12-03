@@ -39,3 +39,5 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 1. Deliverable 1 due. [Rubric](ttps://github.com/ericadamski/simple-chat-app/wiki/Deliverable-1-Rubric) [10%]
 
 1. Complete the [Post-deliverable Checklist](https://github.com/ericadamski/simple-chat-app/wiki/Post-Deliverable-Checklist) [8.75%]
+
+## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-2) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-4)

@@ -16,3 +16,5 @@ Today we embark on yet another exciting journey :ship: through web application d
 1. Setup Heroku! [3.50%]
 
 > TODO: add detailed instruction with images
+
+## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-5) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-7)

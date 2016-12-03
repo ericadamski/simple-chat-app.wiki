@@ -42,3 +42,5 @@ This is our first week of WebDev6, this is where all the exciting stuff begins! 
 
         - assign the other team members as collaborators.
         - block the `develop` and `master` branches until a pull request has been complete.
+
+## [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-2)

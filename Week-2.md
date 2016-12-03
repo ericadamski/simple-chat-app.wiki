@@ -29,3 +29,5 @@ __:boom::bomb::boom:HYPE:boom::bomb::boom:__! We are going to setup our developm
 
     - Clone the repository to your local machine [1.75%]
     - RUN IT! :running: :running: :running: [1.75%]
+
+## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-1) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-3)
