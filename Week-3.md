@@ -1,5 +1,5 @@
 # Week 3
-> Marks [7%]
+> Marks [3.50%]
 
 ## Overview
 
@@ -16,7 +16,7 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 ## Exercises
 > Show @ericadamski for marks
 
-1. Lightbox [3.50%]
+1. Lightbox [1.75%]
 
   > TODO: add images and elaborate on this process
   > TODO: create the base (readonly) pen
@@ -25,7 +25,7 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 
   - Modify the code to get the lightbox to work!
 
-1. MUI style form and NOT! [3.50%]
+1. MUI style form and NOT! [1.75%]
 
   > TODO: add images and elaborate on this process
   > TODO: create the base (readonly) pen
@@ -36,7 +36,7 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 
 ## Homework :computer::pencil::book::house::walking:
 
-1. Deliverable 1 due. [Rubric](ttps://github.com/ericadamski/simple-chat-app/wiki/Deliverable-1-Rubric) [10%]
+1. Deliverable 1 due. [Rubric](ttps://github.com/ericadamski/simple-chat-app/wiki/Deliverable-1-Rubric) [5%]
 
 1. Complete the [Post-deliverable Checklist](https://github.com/ericadamski/simple-chat-app/wiki/Post-Deliverable-Checklist) [8.75%]
 

@@ -15,6 +15,8 @@ __The purpose of this exercise is not to bash your team but rather to understand
 ## Process
 > Tag @ericadamski for marks, or if you have any questions about any point below.
 
+1. All issues must have been pull requested and merged back into develop.
+
 1. The team lead for this week should create an issue in github with the current milestone assigned, assign everyone in your team + @ericadamski. Then everyone from the team must comment on the issue and must include the following things. [8.75%]
   - Your progress so far [1.75%]
   - All the issues you created (and hopefully completed) for the past deliverable. [1.75%]
