@@ -1,5 +1,5 @@
 # Deliverable 3 : Final Product
-> Marks [10%]
+> Marks [5%]
 
 ## Screens
 

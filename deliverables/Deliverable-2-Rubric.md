@@ -1,5 +1,5 @@
 # Deliverable 2 : Interactive Wireframes
-> Marks [10%]
+> Marks [5%]
 
 ## Screens
 

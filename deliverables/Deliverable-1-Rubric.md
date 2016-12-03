@@ -1,5 +1,5 @@
 # Deliverable 1 : Paper Wireframes + Flow Diagrams
-> Marks [10%]
+> Marks [5%]
 
 ## Screens
 
