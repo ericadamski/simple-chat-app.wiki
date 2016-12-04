@@ -41,7 +41,7 @@ __:boom::bomb::boom:HYPE:boom::bomb::boom:__! We are going to setup our developm
 
     - RUN IT! :running: :running: :running: [1.75%]
 
-      - First we have to install `yarn`
+      - First we have to install `yarn` by running `npm install -g yarn` in your terminal
 
       ![install-yarn](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/install-yarn.png)
 
