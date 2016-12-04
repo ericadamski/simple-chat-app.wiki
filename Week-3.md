@@ -20,7 +20,7 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 
   - Head over to [codepen](http://codepen.io/ericadamski/pen/ObQjqY) and fork that pen.
 
-  [![forking from codepen](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/fork-codepen.png)]
+  ![forking from codepen](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/fork-codepen.png)
 
   - Modify the code to get the lightbox to work!
 
