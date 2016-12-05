@@ -29,7 +29,7 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
   > TODO: add images and elaborate on this process
   > TODO: create the base (readonly) pen
 
-  - Head over to [codepen]() and fork the pen.
+  - Head over to [codepen](http://codepen.io/ericadamski/pen/dOmWbm) and fork the pen.
 
   - Add `SASS` using `bourbon` and/or `neat` mixins to create a Google Material UI style form without changing the look of the second form.
 
