@@ -3,6 +3,8 @@
 
 ## Screens
 
+###### Must have [codepens](https://codepen.io) for each screen
+
 - [ ] Username
 - [ ] Main (chat)
 - [ ] Member List
