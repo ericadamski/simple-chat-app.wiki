@@ -39,34 +39,34 @@ This is our first week of WebDev6, this is where all the exciting stuff begins! 
 
     - The selected team member should go to [] and _fork_ the repository by clicking the _fork_ button.
 
-    ![forking](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/forking.png)
+    ![forking](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/forking.png)
 
     - Once said team member has forked the repository go to the settings
 
-    ![github settings](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/settings.png)
+    ![github settings](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/settings.png)
 
     - Once in the settings click on the _collaborators_ item.
 
-    ![github settings detailed](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/settings-options.png)
+    ![github settings detailed](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/settings-options.png)
 
     - assign the other team members as collaborators.
 
-    ![adding collaborators](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/adding-collaborators.png)
+    ![adding collaborators](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/adding-collaborators.png)
 
     - Once that is done, click on the _Branches_ item
 
-    ![github settings detailed](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/settings-options.png)
+    ![github settings detailed](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/settings-options.png)
 
     - Set the default repository to _develop_
 
-    ![default branch](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/default-branch.png)
+    ![default branch](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/default-branch.png)
 
     - Now block the `develop` and `master` branches until a pull request has been complete by selecting it as a _protected branch_
 
-    ![setting the protected branches](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/setting-protected-branches.png)
+    ![setting the protected branches](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/setting-protected-branches.png)
 
     - Make sure both `master` and `develop` have the settigns like below
 
-    ![protected branch settings](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/protecting-branch-settings.png)
+    ![protected branch settings](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/protecting-branch-settings.png)
 
 ## [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-2)

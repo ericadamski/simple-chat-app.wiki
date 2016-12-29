@@ -31,33 +31,33 @@ __:boom::bomb::boom:HYPE:boom::bomb::boom:__! We are going to setup our developm
 
       - Make sure to select `Https`
 
-      ![git-github-clone-https](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/git-github-clone-https.png)
+      ![git-github-clone-https](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/git-github-clone-https.png)
 
-      ![github-clone-select-https](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/select-https.png)
+      ![github-clone-select-https](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/select-https.png)
 
-      ![github-clone](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/git-github-clone-https-2.png)
+      ![github-clone](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/git-github-clone-https-2.png)
 
-      ![git-cli-clone](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/git-clone.png)
+      ![git-cli-clone](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/git-clone.png)
 
     - RUN IT! :running: :running: :running: [1.75%]
 
       - First we have to install `yarn` by running `npm install -g yarn` in your terminal
 
-      ![install-yarn](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/install-yarn.png)
+      ![install-yarn](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/install-yarn.png)
 
       - Then we have to make sure we install the app by running `yarn install`
 
-      ![yarn-install](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/yarn-install-1.png)
-      ![yarn-install-2](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/yarn-install-2.png)
-      ![yarn-install-3](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/yarn-install-3.png)
+      ![yarn-install](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/yarn-install-1.png)
+      ![yarn-install-2](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/yarn-install-2.png)
+      ![yarn-install-3](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/yarn-install-3.png)
 
       - Once that is complete we can run `yarn dev`
 
-      ![yarn-dev-1](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/yarn-dev-1.png)
-      ![yarn-dev-2](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/yarn-dev-2.png)
+      ![yarn-dev-1](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/yarn-dev-1.png)
+      ![yarn-dev-2](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/yarn-dev-2.png)
 
       - Finally head over to a browser and go to `localhost:3000` to see the :boom:app!:boom:
 
-      ![dev-app](https://github.com/ericadamski/simple-chat-app/blob/release/1.0.0/wiki-images/dev-app.png)
+      ![dev-app](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/dev-app.png)
 
 ## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-1) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-3)
