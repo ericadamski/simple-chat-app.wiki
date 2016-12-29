@@ -16,7 +16,9 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 ## Exercises
 > Show @ericadamski for marks
 
-1. Lightbox [1.75%]
+Choose one of the two options below:
+
+1. Lightbox [3.5%]
 
   - Head over to [codepen](http://codepen.io/ericadamski/pen/ObQjqY) and fork that pen.
 
@@ -24,14 +26,11 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 
   - Modify the code to get the lightbox to work!
 
-1. MUI style form and NOT! [1.75%]
-
-  > TODO: add images and elaborate on this process
-  > TODO: create the base (readonly) pen
+1. MUI style form [3.5%]
 
   - Head over to [codepen](http://codepen.io/ericadamski/pen/dOmWbm) and fork the pen.
 
-  - Add `SASS` using `bourbon` and/or `neat` mixins to create a Google Material UI style form without changing the look of the second form.
+  - Add `SASS` using `bourbon` and/or `neat` mixins to create a Google Material UI style form without changing the look of the first form.
 
 ## Homework :computer::pencil::book::house::walking:
 
@@ -39,4 +38,4 @@ This week we will be delving into [codepen](https://codepen.io/) and how it can 
 
 1. Complete the [Post-deliverable Checklist](https://github.com/ericadamski/simple-chat-app/wiki/Post-Deliverable-Checklist) [8.75%]
 
-## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-2) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-4)
+## [:arrow_left: Previous Week](https://github.com/ericadamski/simple-chat-app/wiki/Week-2) | [Next Week :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-4)

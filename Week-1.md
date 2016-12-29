@@ -69,4 +69,4 @@ This is our first week of WebDev6, this is where all the exciting stuff begins! 
 
     ![protected branch settings](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/protecting-branch-settings.png)
 
-## [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-2)
+## [Next Week :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-2)

@@ -5,4 +5,4 @@
 
 :calendar: Today is a work period! + presentations!
 
-## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-8)
+## [:arrow_left: Previous Week](https://github.com/ericadamski/simple-chat-app/wiki/Week-8)

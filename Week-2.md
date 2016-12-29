@@ -60,4 +60,4 @@ __:boom::bomb::boom:HYPE:boom::bomb::boom:__! We are going to setup our developm
 
       ![dev-app](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/dev-app.png)
 
-## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-1) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-3)
+## [:arrow_left: Previous Week](https://github.com/ericadamski/simple-chat-app/wiki/Week-1) | [Next Week :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-3)

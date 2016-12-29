@@ -15,4 +15,4 @@
 
 1. Complete the [Post-deliverable Checklist](https://github.com/ericadamski/simple-chat-app/wiki/Post-Deliverable-Checklist) [8.75%]
 
-## [:arrow_left: PREVIOUS WEEK](https://github.com/ericadamski/simple-chat-app/wiki/Week-4) | [NEXT WEEK :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-6)
+## [:arrow_left: Previous Week](https://github.com/ericadamski/simple-chat-app/wiki/Week-4) | [Next Week :arrow_right:](https://github.com/ericadamski/simple-chat-app/wiki/Week-6)
