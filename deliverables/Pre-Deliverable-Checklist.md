@@ -23,7 +23,7 @@ This is the process you will be completing a few weeks before every deliverable.
 
     ![creating-milestone-3](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/adding-milestones-3.png)
 
-1. As a group decided what your product will look at the end of this sprint then with the team lead moderating each person must create an issue in github, assign themselves, select the appropriate milestone and write a description of how to accomplish the task. [1.75%]
+1. As a group, decide what your product will look like at the end of this sprint. Then with the team lead moderating, each person must create *separate* issues in Github, assign themselves, select the appropriate milestone and write a description of how to accomplish the task. [1.75%]
 
     - Head over to the issues tab in your github repository and create a new issue
 
