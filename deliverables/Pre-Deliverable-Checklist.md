@@ -33,7 +33,7 @@ This is the process you will be completing a few weeks before every deliverable.
 
     ![tabs-issues](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/issues-adding-milestone.png)
 
-    - The configuration should like something like this once you are done
+    - The configuration should look something like this once you are done
 
     ![issues-configuration](https://github.com/ericadamski/simple-chat-app/blob/develop/wiki-images/complete-assigning-issues.png)
 
